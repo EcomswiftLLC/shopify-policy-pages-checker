@@ -1,0 +1,40 @@
+{
+  "name": "shopify-policy-pages-checker",
+  "version": "1.0.0",
+  "description": "Checks a Shopify store's policy pages (refund, privacy, terms, shipping, contact): unpublished or unlinked policies, template placeholders, stub-length pages, and the practical details a shopper looks for.",
+  "license": "MIT",
+  "author": "Ecom Swift LLC",
+  "bin": {
+    "spp": "bin/spp.js"
+  },
+  "main": "lib/rules.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "samples"
+  ],
+  "keywords": [
+    "shopify",
+    "policies",
+    "refund-policy",
+    "privacy-policy",
+    "terms-of-service",
+    "shipping-policy",
+    "audit",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EcomswiftLLC/shopify-policy-pages-checker.git"
+  },
+  "homepage": "https://github.com/EcomswiftLLC/shopify-policy-pages-checker",
+  "bugs": {
+    "url": "https://github.com/EcomswiftLLC/shopify-policy-pages-checker/issues"
+  }
+}
